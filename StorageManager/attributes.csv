@@ -1,0 +1,36 @@
+Length,cm,m,mm,inches
+Width,cm,m,mm,inches
+Height,cm,m,mm,inches
+Diameter,cm,m,mm,inches
+Weight,g,kg,lb
+Color,Red,Blue,Green,Yellow,Black,White,Gray,Orange,Purple
+Material,Plastic,Metal,Rubber,Silicone,Wood,Ceramic,Glass,Composite
+Voltage,V,KV
+Current,A,mA
+Power,W,kW
+Temperature,C,F
+Pressure,Pa,Bar,PSI
+Capacity,ml,L,oz
+Sterility,Sterile,Non-Sterile
+ExpirationDate,Date
+Manufacturer,Text
+Model,Text
+ConnectorType,USB,HDMI,RJ45,VGA,DVI,Other
+CableType,Coaxial,Twisted Pair,Fiber Optic,Other
+Resistance,Ohm,kOhm,MOhm
+Frequency,Hz,kHz,MHz
+Speed,GBps,MBps
+LengthRange,Short,Medium,Long
+PackageType,Box,Bag,Pack,Individual
+Dosage,mg,ml,tablet,patch
+Form,Tablet,Capsule,Syrup,Injection,Ointment,Patch,Powder
+BatchNumber,Text
+StorageCondition,Room Temperature,Refrigerated,Frozen,Other
+MedicalUse,Pain Relief,Antibiotic,Antiseptic,Vitamin,Supplement,Other
+ExpirationMonth,1,2,3,4,5,6,7,8,9,10,11,12
+LotNumber,Text
+AllergenFree,Yes,No
+PrescriptionRequired,Yes,No
+SideEffects,Text
+AdministrationRoute,Oral,Topical,Intravenous,Intramuscular,Subcutaneous,Nasal,Ophthalmic
+Notes,Text

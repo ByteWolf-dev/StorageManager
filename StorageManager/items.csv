@@ -1,0 +1,22 @@
+name,notes,category,quantity,height,capacity,diameter,current,subcategory,color,manufacturer,dosage,locations,temperature,material,power,weight,form,width,length,voltage
+USB Cable 1,Example Manufacturer,Electronics,10,,,,V,Cables,Black,,,ElectricalContainer1_EC1;ElectricalContainer2_EC2,,Plastic,,,,0.5 cm,100 cm,5
+HDMI Cable 2,HDMI Manufacturer,Electronics,5,,,,,Cables,Blue,,,ElectricalContainer3_EC3;ElectricalContainer4_EC4,,Plastic,,,,1 cm,2 m,
+Resistor 1kΩ,,Electronics,50,,,,,Resistors,Blue,Precision resistor 1kΩ ±5%,ResistorCo,ElectricalContainer5_EC5,,Metal,,,,,,
+Capacitor 10μF,,Electronics,32,,,,,Capacitors,Black,Electrolytic capacitor 10μF,Capacitor Inc.,ElectricalContainer6_EC6,,Ceramic,,,,,,
+LED Red,Indicator LED,Electronics,100,0.5 cm,,,,LEDs,Red,LED Manufacturer,,ElectricalContainer1_EC1,,Plastic,,,,0.5 cm,0.5 cm,
+Power Supply 12V,PSU Corp,Electronics,3,3 cm,,,V,Power Supplies,Black,,,ElectricalContainer2_EC2,W,Metal,50,,,5 cm,10 cm,12
+Multimeter,Digital multimeter with leads,Electronics,2,5 cm,,,,Tools,Yellow,ToolCorp,,BigContainer1_BC1,,Plastic,,,,10 cm,20 cm,
+Bandage Roll,Elastic bandage roll,Medical,25,,,,,Bandages,White,HealthCo,,MedicalContainer1_MP1,,Cotton,,50 g,,500 cm,5 cm,
+Antiseptic Cream,For wound care,Medical,15,2 cm,,,,Ointments,White,MedPharma,50 g,MedicalContainer2_MP2,,Plastic,,,Ointment,5 cm,5 cm,
+Paracetamol 500mg,,Medical,100,,PharmaCorp,,,Pills,,,,MedicalContainer3_MP3,500 mg,,Tablet,,Pain relief,,,
+Vitamin C Tablets,,Medical,200,,VitCorp,,,Pills,,,,MedicalContainer4_MP4,100 mg,,Tablet,,Immune support,,,
+Syringe 5ml,,Medical,50,1 cm,Injection,,,Medical Instruments,Plastic,Disposable syringe,MedTools,MedicalContainer5_MP5,,,,,5 ml,1 cm,15 cm,
+Face Mask,,Medical,500,,,,,Gloves & Masks,Blue,Protective surgical mask,,MedicalContainer6_MP6,,Non-Woven,,20 g,,15 cm,10 cm,
+Coaxial Cable 1m,Coaxial RG6 cable,Electronics,20,,,,,Cables,Black,CableMaker,,ElectricalContainer3_EC3,,Plastic,,,,0.5 cm,100 cm,
+RJ45 Connector,,Electronics,50,1 cm,,,,Connectors,,Ethernet connector,ConnectorCo,ElectricalContainer4_EC4,,Plastic,,,,1 cm,2 cm,
+Inductor 100μH,,Electronics,40,1 cm,,,,Inductors,Metal,,100μH SMD inductor,ElectricalContainer5_EC5,,,,,Inductor Inc.,1 cm,1 cm,
+Syrup Cough,Cough relief syrup,Medical,30,5 cm,,,,Syrup,Brown,MedPharma,10 ml,MedicalContainer1_MP1,,Glass,,200 ml,Syrup,3 cm,10 cm,
+Patch Pain Relief,Topical pain relief patch,Medical,50,0.2 cm,,,,Ointments,,HealthCorp,1 unit,MedicalContainer2_MP2,,Plastic,,,Patch,5 cm,5 cm,
+Switch SPST,,Electronics,60,0.5 cm,,,,Switches,,Single-pole switch,SwitchCo,ElectricalContainer1_EC1,,Plastic,,,,1 cm,1 cm,
+IC 555 Timer,,Electronics,25,0.5 cm,,,,ICs,Black,Timer IC for electronics projects,IC Makers,ElectricalContainer2_EC2,,Plastic,,,,2 cm,2 cm,
+First Aid Kit Small,,Medical,10,10 cm,,,,First Aid Kits,Plastic,,Small kit with bandages and ointments,MedicalContainer3_MP3,,,,,MedKit Co,20 cm,25 cm,
